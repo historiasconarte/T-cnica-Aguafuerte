@@ -1,1 +1,2 @@
-# T-cnica-Aguafuerte
+# Técnica-Aguafuerte
+La técnica de aguafuerte se deriva históricamente del sistema del grabado en hueco sobre metal. Su descubrimiento se debe a Wenceslao von Ollmütz, hacia fines del siglo XV. Numerosos artistas han cultivado esta técnica, en particular Rembrandt y Goya, el primero con su inigualada técnica del claroscuro y el español Goya con los originales aguafuertes de sus Caprichos, Desastres de la guerra y Escenas de tauromaquia. Prácticamente, el grabado al aguafuerte no ha tenido aplicación comercial y hasta nuestros días no ha salido de los dominios del arte. 
